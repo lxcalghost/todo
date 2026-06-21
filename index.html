@@ -1,0 +1,23 @@
+html
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <title>Trello Power-Up Placeholder</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script src="https://p.trellocdn.com/power-up.min.js"></script>
+        <style>
+          body { font: 14px system-ui, sans-serif; margin: 2rem; color: #222; }
+        </style>
+      </head>
+      <body>
+        <p>Trello Power-Up placeholder page.</p>
+        <script>
+          window.TrelloPowerUp.initialize({
+            "board-buttons": function () {
+              return [];
+            }
+          });
+        </script>
+      </body>
+    </html>
